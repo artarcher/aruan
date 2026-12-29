@@ -78,10 +78,8 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.5vw,76px);lin
 
 .quote{max-width:900px;margin-bottom:clamp(40px,7vw,90px)}
 .quote blockquote{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(26px,3.8vw,50px);line-height:1.2}
-.quote blockquote::before{content:"«";color:var(--accent);margin-left:-.5em;position:absolute}
 .quote figcaption{margin-top:18px;font-size:clamp(14px,1.3vw,16px);color:var(--soft);letter-spacing:.04em}
 .quote:nth-of-type(even){margin-left:auto;text-align:right}
-.quote:nth-of-type(even) blockquote::before{display:none}
 
 footer{padding:80px 20px 70px;text-align:center;color:var(--soft)}
 footer svg{color:var(--accent);margin-bottom:14px;animation:tw 4s ease-in-out infinite}
@@ -99,7 +97,6 @@ footer p{font-family:var(--serif);font-style:italic;font-size:22px}
   .list li{flex-direction:column;gap:4px}
   .list span{text-align:left}
   .quote:nth-of-type(even){text-align:left}
-  .quote blockquote::before{display:none}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -222,16 +219,20 @@ footer p{font-family:var(--serif);font-style:italic;font-size:22px}
     <h2>Цитаты</h2>
   </div>
   <figure class="quote reveal">
-    <blockquote>Зорко одно лишь сердце. Самого главного глазами не увидишь.</blockquote>
-    <figcaption>Антуан де Сент-Экзюпери, «Маленький принц»</figcaption>
+    <blockquote>«Самый радикальный и смелый акт, который вы можете совершить в этом мире — это позволить себе полностью почувствовать то, что вы чувствуете прямо сейчас, не пытаясь это объяснить, изменить или сбежать.»</blockquote>
+    <figcaption><strong>Jeff Foster</strong><br>Falling in Love with Where You Are</figcaption>
   </figure>
   <figure class="quote reveal">
-    <blockquote>«Что самое смелое, что ты говорил?» — «Помоги».</blockquote>
-    <figcaption>Чарли Макези, «Мальчик, крот, лис и конь»</figcaption>
+    <blockquote>«Разве это не удивительное облегчение — осознать, что прямо сейчас ничто на свете не могло бы быть иным, чем оно есть? Что ЭТО и есть то, как существует Вселенная, и что всему здесь есть место?»</blockquote>
+    <figcaption><strong>Joan Tollifson</strong><br>Nothing to Grasp</figcaption>
   </figure>
   <figure class="quote reveal">
-    <blockquote>Ты навсегда в ответе за тех, кого приручил.</blockquote>
-    <figcaption>Антуан де Сент-Экзюпери, «Маленький принц»</figcaption>
+    <blockquote>«Брат! я не уныл и не упал духом. Жизнь везде жизнь, жизнь в нас самих, а не во внешнем. Подле меня будут люди, и быть человеком между людьми и остаться им навсегда, в каких бы то ни было несчастьях, не уныть и не пасть — вот в чём жизнь, в чём задача её. Я сознал это. Эта идея вошла в плоть и кровь мою.»</blockquote>
+    <figcaption><strong>Фёдор Достоевский</strong><br>Из письма М. М. Достоевскому<br>22 декабря 1849. Петербург. Петропавловская крепость</figcaption>
+  </figure>
+  <figure class="quote reveal">
+    <blockquote>«Нам была дана заповедь: «Люби ближнего, как самого себя», — но если правильно понять эту заповедь, то можно прочесть в ней и обратное утверждение: «Ты обязан любить себя должным образом».»</blockquote>
+    <figcaption><strong>Сёрен Кьеркегор</strong><br>Дела любви</figcaption>
   </figure>
 </section>
 <!-- /section:quotes -->
